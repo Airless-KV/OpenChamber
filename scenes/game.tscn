@@ -244,7 +244,6 @@ AnchorPosition = Vector3(36, 6.4, -4)
 OrbitRadiusX = 13.0
 OrbitRadiusZ = 12.0
 FlightSpeed = 4.7
-HasGlowingEyes = true
 InitialAngleDegrees = 15.0
 
 [node name="Crow_East_Mid" parent="CrowFlock" unique_id=167829002 instance=ExtResource("22_crow")]
@@ -254,9 +253,7 @@ OrbitRadiusX = 12.0
 OrbitRadiusZ = 11.0
 FlightSpeed = 4.4
 BaseHeight = 6.3
-AltitudeAmplitude = 0.35
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 120.0
 
 [node name="Crow_East_Far" parent="CrowFlock" unique_id=167829003 instance=ExtResource("22_crow")]
@@ -267,7 +264,6 @@ OrbitRadiusZ = 13.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-HasGlowingEyes = true
 InitialAngleDegrees = 240.0
 
 [node name="Crow_North_Near" parent="CrowFlock" unique_id=167829004 instance=ExtResource("22_crow")]
@@ -278,8 +274,8 @@ OrbitRadiusZ = 10.0
 FlightSpeed = 4.0
 AltitudeAmplitude = 0.3
 OrbitClockwise = false
-HasGlowingEyes = false
 InitialAngleDegrees = 45.0
+HasGlowingEyes = false
 
 [node name="Crow_North_Mid" parent="CrowFlock" unique_id=167829005 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 6.3, -24)
@@ -288,8 +284,6 @@ OrbitRadiusX = 12.0
 OrbitRadiusZ = 10.0
 FlightSpeed = 4.3
 BaseHeight = 6.3
-AltitudeAmplitude = 0.35
-HasGlowingEyes = true
 InitialAngleDegrees = 160.0
 
 [node name="Crow_North_Far" parent="CrowFlock" unique_id=167829006 instance=ExtResource("22_crow")]
@@ -301,7 +295,6 @@ FlightSpeed = 4.9
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 290.0
 
 [node name="Crow_South_Near" parent="CrowFlock" unique_id=167829007 instance=ExtResource("22_crow")]
@@ -310,8 +303,8 @@ AnchorPosition = Vector3(2, 6.2, 18)
 OrbitRadiusX = 11.0
 OrbitRadiusZ = 10.0
 FlightSpeed = 4.1
-HasGlowingEyes = false
 InitialAngleDegrees = 30.0
+HasGlowingEyes = false
 
 [node name="Crow_South_Mid" parent="CrowFlock" unique_id=167829008 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 6.3, 24)
@@ -320,9 +313,7 @@ OrbitRadiusX = 12.0
 OrbitRadiusZ = 11.0
 FlightSpeed = 4.4
 BaseHeight = 6.3
-AltitudeAmplitude = 0.35
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 140.0
 
 [node name="Crow_South_Far" parent="CrowFlock" unique_id=167829009 instance=ExtResource("22_crow")]
@@ -333,7 +324,6 @@ OrbitRadiusZ = 13.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-HasGlowingEyes = true
 InitialAngleDegrees = 250.0
 
 [node name="Crow_West_Near" parent="CrowFlock" unique_id=167829010 instance=ExtResource("22_crow")]
@@ -343,7 +333,6 @@ OrbitRadiusX = 13.0
 OrbitRadiusZ = 12.0
 FlightSpeed = 4.7
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 75.0
 
 [node name="Crow_West_Mid" parent="CrowFlock" unique_id=167829011 instance=ExtResource("22_crow")]
@@ -353,104 +342,84 @@ OrbitRadiusX = 12.0
 OrbitRadiusZ = 11.0
 FlightSpeed = 4.4
 BaseHeight = 6.3
-AltitudeAmplitude = 0.35
-HasGlowingEyes = true
 InitialAngleDegrees = 195.0
 
 [node name="Crow_West_Far" parent="CrowFlock" unique_id=167829012 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -44, 6.5, 8)
 AnchorPosition = Vector3(-44, 6.5, 8)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 310.0
 
 [node name="Crow_NE_Near" parent="CrowFlock" unique_id=167829013 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 6.4, -32)
 AnchorPosition = Vector3(34, 6.4, -32)
-OrbitRadiusX = 14.0
 OrbitRadiusZ = 13.0
 FlightSpeed = 4.8
-HasGlowingEyes = true
 InitialAngleDegrees = 60.0
 
 [node name="Crow_NE_Far" parent="CrowFlock" unique_id=167829014 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 6.5, -38)
 AnchorPosition = Vector3(42, 6.5, -38)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 210.0
 
 [node name="Crow_NW_Near" parent="CrowFlock" unique_id=167829015 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 6.4, -32)
 AnchorPosition = Vector3(-34, 6.4, -32)
-OrbitRadiusX = 14.0
 OrbitRadiusZ = 13.0
 FlightSpeed = 4.8
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 90.0
 
 [node name="Crow_NW_Far" parent="CrowFlock" unique_id=167829016 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42, 6.5, -38)
 AnchorPosition = Vector3(-42, 6.5, -38)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-HasGlowingEyes = true
 InitialAngleDegrees = 270.0
 
 [node name="Crow_SE_Near" parent="CrowFlock" unique_id=167829017 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34, 6.4, 32)
 AnchorPosition = Vector3(34, 6.4, 32)
-OrbitRadiusX = 14.0
 OrbitRadiusZ = 13.0
 FlightSpeed = 4.8
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 105.0
 
 [node name="Crow_SE_Far" parent="CrowFlock" unique_id=167829018 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 6.5, 38)
 AnchorPosition = Vector3(42, 6.5, 38)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-HasGlowingEyes = true
 InitialAngleDegrees = 285.0
 
 [node name="Crow_SW_Near" parent="CrowFlock" unique_id=167829019 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34, 6.4, 32)
 AnchorPosition = Vector3(-34, 6.4, 32)
-OrbitRadiusX = 14.0
 OrbitRadiusZ = 13.0
 FlightSpeed = 4.8
-HasGlowingEyes = true
 InitialAngleDegrees = 135.0
 
 [node name="Crow_SW_Far" parent="CrowFlock" unique_id=167829020 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42, 6.5, 38)
 AnchorPosition = Vector3(-42, 6.5, 38)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 330.0
 
 [node name="Crow_FarmCenter_High" parent="CrowFlock" unique_id=167829021 instance=ExtResource("22_crow")]
@@ -460,10 +429,8 @@ OrbitRadiusX = 12.0
 OrbitRadiusZ = 12.0
 FlightSpeed = 3.8
 BaseHeight = 8.5
-AltitudeAmplitude = 0.35
-OrbitClockwise = true
-HasGlowingEyes = false
 InitialAngleDegrees = 45.0
+HasGlowingEyes = false
 
 [node name="Crow_Cabin_Perimeter" parent="CrowFlock" unique_id=167829022 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6.8, -4)
@@ -474,19 +441,16 @@ FlightSpeed = 4.1
 BaseHeight = 6.8
 AltitudeAmplitude = 0.3
 OrbitClockwise = false
-HasGlowingEyes = false
 InitialAngleDegrees = 160.0
+HasGlowingEyes = false
 
 [node name="Crow_NorthMeadow_Mid" parent="CrowFlock" unique_id=167829023 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.5, -46)
 AnchorPosition = Vector3(0, 6.5, -46)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-OrbitClockwise = true
-HasGlowingEyes = true
 InitialAngleDegrees = 80.0
 
 [node name="Crow_EastRidge_Mid" parent="CrowFlock" unique_id=167829024 instance=ExtResource("22_crow")]
@@ -498,7 +462,6 @@ FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 220.0
 
 [node name="Crow_SouthGrove_Mid" parent="CrowFlock" unique_id=167829025 instance=ExtResource("22_crow")]
@@ -509,8 +472,6 @@ OrbitRadiusZ = 15.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-OrbitClockwise = true
-HasGlowingEyes = true
 InitialAngleDegrees = 110.0
 
 [node name="Crow_WestForest_Mid" parent="CrowFlock" unique_id=167829026 instance=ExtResource("22_crow")]
@@ -522,31 +483,25 @@ FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 290.0
 
 [node name="Crow_NE_Canopy" parent="CrowFlock" unique_id=167829027 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 6.5, -42)
 AnchorPosition = Vector3(38, 6.5, -42)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
-OrbitClockwise = true
-HasGlowingEyes = true
 InitialAngleDegrees = 175.0
 
 [node name="Crow_SW_Canopy" parent="CrowFlock" unique_id=167829028 instance=ExtResource("22_crow")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38, 6.5, 42)
 AnchorPosition = Vector3(-38, 6.5, 42)
 OrbitRadiusX = 15.0
-OrbitRadiusZ = 14.0
 FlightSpeed = 5.0
 BaseHeight = 6.5
 AltitudeAmplitude = 0.4
 OrbitClockwise = false
-HasGlowingEyes = true
 InitialAngleDegrees = 340.0
 
 [node name="WorldFoliage" parent="." unique_id=1847192830 instance=ExtResource("19_foliage")]
